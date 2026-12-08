@@ -1,6 +1,6 @@
 cask "ionized-bar-nightly" do
-  version "2026-11-26"
-  sha256 "e238ff1d1d9c1e5c660c0dc50def2ef210ccb38d8e292bee1b8a21a7a9743386" # set by ionized-bar's nightly workflow
+  version "2026-12-08"
+  sha256 "2627f25d8e41bbc0546f600a3d88fe0856594f43117fa361090201d5f015d5c1" # set by ionized-bar's nightly workflow
 
   url "https://github.com/adericbourg/ionized-bar/releases/download/nightly-#{version}/IonizedBar-nightly-#{version}.zip"
   name "Ionized Bar Nightly"
